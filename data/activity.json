@@ -1,33 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:56:24.299Z",
+  "updatedAt": "2026-12-31T22:56:58.159Z",
   "range": {
-    "from": "2025-12-30",
-    "to": "2026-12-29"
+    "from": "2026-01-01",
+    "to": "2026-12-31"
   },
   "algorithmicProblemsSolved": "900+",
   "totals": {
-    "githubContributions": 121
+    "githubContributions": 118
   },
   "sources": {
     "github": {
-      "updatedAt": "2026-12-29T22:56:24.299Z"
+      "updatedAt": "2026-12-31T22:56:58.159Z"
     },
     "leetcode": {
-      "updatedAt": "2026-12-29T22:56:24.299Z"
+      "updatedAt": "2026-12-31T22:56:58.159Z"
     }
   },
   "days": [
-    {
-      "date": "2025-12-30",
-      "dsa": 10,
-      "dev": 0
-    },
-    {
-      "date": "2025-12-31",
-      "dsa": 6,
-      "dev": 3
-    },
     {
       "date": "2026-01-01",
       "dsa": 0,
@@ -1840,6 +1830,16 @@
     },
     {
       "date": "2026-12-29",
+      "dsa": 0,
+      "dev": 0
+    },
+    {
+      "date": "2026-12-30",
+      "dsa": 0,
+      "dev": 0
+    },
+    {
+      "date": "2026-12-31",
       "dsa": 0,
       "dev": 0
     }
